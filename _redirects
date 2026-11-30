@@ -4,8 +4,8 @@
 # Proxy (200) each workshop's Netlify site under a path; first match wins, so keep the catch-all last.
 http://teaching.cynthiahqy.com/quarto-ai/* https://teaching.cynthiahqy.com/quarto-ai/:splat 301!
 https://teaching.cynthiahqy.com/quarto-ai/* https://wombat2026-quarto.netlify.app/:splat 200!
-http://teaching.cynthiahqy.com/* https://www.cynthiahqy.com/ 302!
-https://teaching.cynthiahqy.com/* https://www.cynthiahqy.com/ 302!
+http://teaching.cynthiahqy.com/* https://www.cynthiahqy.com/teaching 302!
+https://teaching.cynthiahqy.com/* https://www.cynthiahqy.com/teaching 302!
 
 # ---- website sections ----
 

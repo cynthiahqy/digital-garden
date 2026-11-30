@@ -1,0 +1,24 @@
+---
+title: Teaching
+description: "Workshops and teaching materials by Cynthia Huang."
+listing:
+  - id: teaching
+    type: default
+    sort: "date desc"
+    fields: [date, title, description, categories]
+    date-format: "D MMMM YYYY"
+    field-links: [title]
+    contents:
+        - title: "Introduction to Publishing with Quarto"
+          description: |
+            Tutorial at [WOMBAT 2026](https://wombat2026.numbat.space/program/tutorials/GH98C8.html), Monash University.
+            Render, edit and debug Quarto documents yourself, then use AI to turn a report into a small website and check its work.
+          date: 2026-11-30
+          categories: [Workshop, Quarto, AI]
+          path: https://teaching.cynthiahqy.com/quarto-ai/
+---
+
+Materials from workshops and courses I teach. Each site stays online after the event, so you can keep working through it at your own pace.
+
+::: {#teaching}
+:::

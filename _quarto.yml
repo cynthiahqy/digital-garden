@@ -28,6 +28,7 @@ website:
       - blog.qmd
       - sidebar:gallery
       - research.qmd
+      - teaching.qmd
       - text: Talks
         href: https://talks.cynthiahqy.com
       - text: CV
