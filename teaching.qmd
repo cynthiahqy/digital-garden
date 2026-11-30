@@ -18,7 +18,7 @@ listing:
           path: https://teaching.cynthiahqy.com/quarto-ai/
         - title: "Reproducibility in Economics Research"
           description: |
-            Two-session workshop for BEX5482, Monash University (16 and 23 September 2025).
+            Two-session workshop for BEX5482, Monash University, taught in 2024 and 2025 (materials from September 2025).
             Reproducible research with Quarto and GitHub, with AEA replication standards in mind.
           date: 2025-09-16
           categories: [Workshop, Quarto, GitHub]
