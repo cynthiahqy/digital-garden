@@ -30,9 +30,42 @@ listing:
           date: 2023-07-18
           categories: [Workshop, Quarto, GitHub]
           path: https://cynthiahqy.github.io/monash-quarto-aea/
+  - id: courses
+    type: default
+    sort: "date desc"
+    fields: [title, description, categories]
+    field-links: [title]
+    contents:
+        - title: "Advanced Statistical Programming using R"
+          description: |
+            Course at LMU Munich, summer semester 2026.
+            Advanced R workflows, functions and packages, with examples close to real-life scenarios.
+          date: 2026-04-16
+          categories: [Course, R]
+          path: https://soda-lmu.github.io/StatProg2-2026-SoSe/
+        - title: "Human-AI Collaboration in Statistical Reasoning and Data Science"
+          description: |
+            Research seminar at LMU Munich, summer semester 2026.
+          date: 2026-04-15
+          categories: [Seminar, AI]
+        - title: "LLMs for Preparing Data in R"
+          description: |
+            Guest lecture in the Wild Caught Data unit, Monash University, May 2025.
+          date: 2025-05-19
+          categories: [Guest lecture, R, AI]
+          path: https://cynthiahqy.quarto.pub/wcd2025_w11/
 ---
 
-Materials from workshops and courses I teach. Each site stays online after the event, so you can keep working through it at your own pace.
+Materials from workshops and courses I teach.
+
+## Workshops
+
+Each site stays online after the event, so you can keep working through it at your own pace.
 
 ::: {#teaching}
+:::
+
+## Courses & lectures
+
+::: {#courses}
 :::
