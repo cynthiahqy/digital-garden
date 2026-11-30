@@ -1,9 +1,24 @@
 # see: https://docs.netlify.com/routing/redirects/redirect-options/#domain-level-redirects
 
 # ---- teaching subdomain ----
-# Proxy (200) each workshop's Netlify site under a path; first match wins, so keep the catch-all last.
-http://teaching.cynthiahqy.com/quarto-ai/* https://teaching.cynthiahqy.com/quarto-ai/:splat 301!
-https://teaching.cynthiahqy.com/quarto-ai/* https://wombat2026-quarto.netlify.app/:splat 200!
+# Redirect each workshop path to its Netlify site; first match wins, so keep the catch-all last.
+http://teaching.cynthiahqy.com/quarto-ai/* https://wombat2026-quarto.netlify.app/:splat 302!
+https://teaching.cynthiahqy.com/quarto-ai/* https://wombat2026-quarto.netlify.app/:splat 302!
+# Short workshop URLs missing /quarto-ai
+http://teaching.cynthiahqy.com/1a-welcome/* https://wombat2026-quarto.netlify.app/1a-welcome/:splat 302!
+https://teaching.cynthiahqy.com/1a-welcome/* https://wombat2026-quarto.netlify.app/1a-welcome/:splat 302!
+http://teaching.cynthiahqy.com/1b-quarto/* https://wombat2026-quarto.netlify.app/1b-quarto/:splat 302!
+https://teaching.cynthiahqy.com/1b-quarto/* https://wombat2026-quarto.netlify.app/1b-quarto/:splat 302!
+http://teaching.cynthiahqy.com/1c-debugging/* https://wombat2026-quarto.netlify.app/1c-debugging/:splat 302!
+https://teaching.cynthiahqy.com/1c-debugging/* https://wombat2026-quarto.netlify.app/1c-debugging/:splat 302!
+http://teaching.cynthiahqy.com/1d-projects/* https://wombat2026-quarto.netlify.app/1d-projects/:splat 302!
+https://teaching.cynthiahqy.com/1d-projects/* https://wombat2026-quarto.netlify.app/1d-projects/:splat 302!
+http://teaching.cynthiahqy.com/2a-working-with-ai/* https://wombat2026-quarto.netlify.app/2a-working-with-ai/:splat 302!
+https://teaching.cynthiahqy.com/2a-working-with-ai/* https://wombat2026-quarto.netlify.app/2a-working-with-ai/:splat 302!
+http://teaching.cynthiahqy.com/2b-projects-with-ai/* https://wombat2026-quarto.netlify.app/2b-projects-with-ai/:splat 302!
+https://teaching.cynthiahqy.com/2b-projects-with-ai/* https://wombat2026-quarto.netlify.app/2b-projects-with-ai/:splat 302!
+http://teaching.cynthiahqy.com/2c-wrap-up/* https://wombat2026-quarto.netlify.app/2c-wrap-up/:splat 302!
+https://teaching.cynthiahqy.com/2c-wrap-up/* https://wombat2026-quarto.netlify.app/2c-wrap-up/:splat 302!
 http://teaching.cynthiahqy.com/* https://www.cynthiahqy.com/ 302!
 https://teaching.cynthiahqy.com/* https://www.cynthiahqy.com/ 302!
 
