@@ -1,0 +1,71 @@
+---
+title: Teaching
+description: "Workshops and teaching materials by Cynthia Huang."
+listing:
+  - id: teaching
+    type: default
+    sort: "date desc"
+    fields: [date, title, description, categories]
+    date-format: "D MMMM YYYY"
+    field-links: [title]
+    contents:
+        - title: "Introduction to Publishing with Quarto"
+          description: |
+            Tutorial at [WOMBAT 2026](https://wombat2026.numbat.space/program/tutorials/GH98C8.html), Monash University.
+            Render, edit and debug Quarto documents yourself, then use AI to turn a report into a small website and check its work.
+          date: 2026-11-30
+          categories: [Workshop, Quarto, AI]
+          path: https://teaching.cynthiahqy.com/quarto-ai/
+        - title: "Reproducibility in Economics Research"
+          description: |
+            Two-session workshop for BEX5482, Monash University, taught in 2024 and 2025 (materials from September 2025).
+            Reproducible research with Quarto and GitHub, with AEA replication standards in mind.
+          date: 2025-09-16
+          categories: [Workshop, Quarto, GitHub]
+          path: https://cynthiahqy.quarto.pub/2025-quarto-monash-bex5482
+        - title: "Meeting AEA Replication Standards using Quarto and GitHub"
+          description: |
+            Workshop for the Department of Economics, Monash University (18–20 July 2023).
+            Adapted from [Mine Çetinkaya-Rundel's Quarto workshop at SDSS 2023](https://github.com/mine-cetinkaya-rundel/quarto-sdss) (CC BY 4.0).
+          date: 2023-07-18
+          categories: [Workshop, Quarto, GitHub]
+          path: https://cynthiahqy.github.io/monash-quarto-aea/
+  - id: courses
+    type: default
+    sort: "date desc"
+    fields: [title, description, categories]
+    field-links: [title]
+    contents:
+        - title: "Advanced Statistical Programming using R"
+          description: |
+            Course at LMU Munich, summer semester 2026.
+            Advanced R workflows, functions and packages, with examples close to real-life scenarios.
+          date: 2026-04-16
+          categories: [Course, R]
+          path: https://soda-lmu.github.io/StatProg2-2026-SoSe/
+        - title: "Human-AI Collaboration in Statistical Reasoning and Data Science"
+          description: |
+            Research seminar at LMU Munich, summer semester 2026.
+          date: 2026-04-15
+          categories: [Seminar, AI]
+        - title: "LLMs for Preparing Data in R"
+          description: |
+            Guest lecture in the Wild Caught Data unit, Monash University, May 2025.
+          date: 2025-05-19
+          categories: [Guest lecture, R, AI]
+          path: https://cynthiahqy.quarto.pub/wcd2025_w11/
+---
+
+Materials from workshops and courses I teach.
+
+## Workshops
+
+Each site stays online after the event, so you can keep working through it at your own pace.
+
+::: {#teaching}
+:::
+
+## Courses & lectures
+
+::: {#courses}
+:::

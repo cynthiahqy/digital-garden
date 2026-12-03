@@ -23,6 +23,8 @@ about:
 
 Check out my [now page](now.qmd) for semi-frequent updates on what I'm working on and thinking about. My favourite side hats at the moment are co-host of the [Random Sample](https://www.therandomsample.com.au/) podcast, and [Quarto](https://quarto.org) evangelist and tinkerer.
 
+I also teach statistical programming, Quarto and working with AI. You can find my workshops and course materials on my [Teaching page](teaching.qmd).
+
 
 <!-- 🤹🏻This blog is a seed nursery for holding ideas, thoughts and projects I'm juggling while I build my [digital garden](https://maggieappleton.com/garden-history). Expect anything from machine learning, data wrangling, reproducible workflows, teaching pedagogy to half-formed opinions on social issues, personal data-viz, and winding journeys through my special interests of the moment. -->
 
