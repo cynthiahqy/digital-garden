@@ -2,6 +2,19 @@
 
 This is a [now page](https://nownownow.com/about), where I occasionally update where I am, what I'm doing, and/or what I'm *trying* to focus on.
 
+## Nov 2026
+
+**📍 Melbourne, Australia**
+
+Excited to be back at Monash University working on R packages, and having lots of conversations about data analysis, visualisation and AI. A few recent highlights:
+
+- 👩🏻‍🏫 Teaching [Introduction to Publishing with Quarto](https://teaching.cynthiahqy.com/quarto-ai/) and hosting a conversation with Hadley Wickham and Damjan Vukcevic about Data Analyis & AI at [WOMBAT 2026](https://wombat2026.numbat.space/program/tutorials/GH98C8.html)
+- ✍️ Reflecting on [teaching statistical programming in the age of AI](posts/stat-prog-with-ai/index.qmd)
+- 🧰 Put my workshops and courses together on a [Teaching page](teaching.qmd)
+- 🎨  Grand Unified Grammar of Graphics workshop at IEEE VIS2026 in Boston where I presented [Semantic Validity vs. Graphical Arrangement in Visualization Grammars](https://arxiv.org/abs/2611.21073)
+- 🤔 Thinking hard about time and the grammar of graphics, including an [updated preprint](https://doi.org/10.48550/arXiv.2510.25656) for `{ggtime}`
+- 🤖 Working on data-diffs, more grammars and ggtime vignettes at the NUMBAT2026 Hackathon.
+
 ## Apr 2026
 
 **📍 Munich, Germany**
